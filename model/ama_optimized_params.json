@@ -1,0 +1,10 @@
+{
+  "best_params": [
+    0.33356243424358234,
+    12,
+    6,
+    48
+  ],
+  "best_fitness": 0.4268565089151622,
+  "feature_name": "AMA_GA_Optimized"
+}

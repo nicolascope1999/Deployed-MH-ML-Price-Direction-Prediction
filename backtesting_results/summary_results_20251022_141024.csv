@@ -1,0 +1,2 @@
+step,date,close_price,training_samples,rf_prediction,rf_confidence,xgb_prediction,xgb_confidence,ensemble_prediction,ensemble_confidence
+1,2025-10-19,1.16578,1782,-1,0,-1,0,-1,0
